@@ -1,0 +1,46 @@
+MIT License
+
+Copyright (c) 2026 bfXcm
+Portions Copyright (c) 2008-2026 hiyohiyo (CrystalDiskInfo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Third-Party Components & Font Notice
+-------------------------------------------------------------------------------
+
+1. Dear ImGui (third_party/imgui)
+   Copyright (c) 2014-2025 Omar Cornut, MIT License (see third_party/imgui/LICENSE.txt).
+
+2. ImPlot (third_party/implot)
+   Copyright (c) 2020-2025 Evan Pezent, MIT License (see third_party/implot/LICENSE).
+
+3. SQLite
+   Public Domain (https://www.sqlite.org/copyright.html).
+
+4. MiSans Font (NOT covered by MIT License)
+   This software uses Xiaomi MiSans fonts in its user interface.
+   MiSans fonts are copyrighted by Xiaomi Inc. and are governed independently by
+   the "MiSans Fonts Intellectual Property License Agreement"
+   (https://hyperos.mi.com/font), which permits royalty-free personal and
+   commercial use (including embedding in software) subject to:
+     - Explicitly indicating in the software that MiSans fonts are used;
+     - No adaptation, modification, or secondary development of the font files;
+     - No standalone redistribution, sublicensing, or resale of the font files.
+   MiSans font files are intentionally excluded from this source repository.

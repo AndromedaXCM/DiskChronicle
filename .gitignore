@@ -1,0 +1,23 @@
+# Executables
+*.exe
+
+# Build artifacts
+build_obj/
+*.o
+*.obj
+*.res
+*.tmp
+
+# Logs & local history cache
+*.log
+DiskChronicle_*.log
+cache/
+imgui.ini
+
+# Font files (do NOT commit proprietary MiSans font files to source repo)
+fonts/*.ttf
+fonts/*.otf
+fonts/*.ttc
+
+# Local reference tools
+CrystalDiskInfo/
